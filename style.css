@@ -1,0 +1,71 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #121212;
+    color: #fff;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  
+  .container {
+    text-align: center;
+  }
+  
+  .highlight {
+    color: #32cd32;
+  }
+  
+  .form-container {
+    background-color: #1e90ff;
+    padding: 20px;
+    border-radius: 10px;
+    position: relative;
+    display: inline-block;
+  }
+  
+  form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  input {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+  }
+  
+  button {
+    padding: 10px;
+    background-color: #32cd32;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  button:hover {
+    background-color: #28a745;
+  }
+  
+  .animated-character {
+    width: 100px;
+    height: 100px;
+    background-image: url('character.png'); /* Replace with your character image */
+    background-size: cover;
+    position: absolute;
+    top: -50px;
+    left: -50px;
+    animation: float 3s infinite ease-in-out;
+  }
+  
+  @keyframes float {
+    0%, 100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-20px);
+    }
+  }
